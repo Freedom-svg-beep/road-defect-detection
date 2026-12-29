@@ -1,0 +1,39 @@
+# Datasets & Local Training Outputs
+dataset/
+runs/
+v2/runs_v2/
+v2/heatmaps/
+v2/gradcam_heatmaps/
+v2/lateral_cases/
+
+# Databases, Caches & Temporary Artifacts
+*.db
+v2/road_v2.db
+*.sqlite
+*.sqlite3
+*.cache
+*.bak
+*.log
+
+# Private / Local Drafts & IDE Metadata
+存稿/
+copyright_docs/
+.agents/
+.claude/
+.env
+.env.*
+.vscode/
+.idea/
+
+# Python Environments & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS Files
+.DS_Store
+Thumbs.db

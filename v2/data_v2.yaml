@@ -1,0 +1,15 @@
+# V2 数据集配置文件（相对路径规范版）
+# 使用前请将开源道路病害数据集按 YOLO 目录结构放置于项目根目录下的 ./dataset 文件夹：
+#   dataset/
+#     ├── train/images/ & train/labels/   (2657 张训练图与标签)
+#     └── valid/images/ & valid/labels/   (664 张验证图与标签)
+path: ./dataset
+train: train/images
+val: valid/images
+
+nc: 4
+names:
+  0: alligator cracking
+  1: lateral cracking
+  2: longitudinal cracking
+  3: pothole

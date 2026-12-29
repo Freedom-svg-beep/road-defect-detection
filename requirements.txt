@@ -1,0 +1,17 @@
+# Core Deep Learning & YOLO Framework
+torch>=2.1.0
+torchvision>=0.16.0
+ultralytics==8.4.254
+
+# ONNX Export & CPU Inference Runtime
+onnx>=1.16.0
+onnxruntime>=1.18.0
+
+# Image Processing & Data Analysis
+opencv-python>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# V1.0 & V2.0 Interactive Inspection Web App
+streamlit>=1.30.0
